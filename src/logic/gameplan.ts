@@ -1,35 +1,35 @@
-import type { BlobOptions } from "buffer";
-import { useState } from "react";
-interface PlayerDAta{
-    name: string
-    score:number
-
+interface GameMasterData {
+    score: number;
+    name: string;
 
 }
-
-export const UsePlayerLogic=()=>{
-    const [player,setPlayer]= useState<PlayerDAta[]>([{
-        name:"P1",score:0
-    },
-    {
-        name:"P2",score:0
-    }
-
-    
-])
-        
-    
+interface PlayerData {
+    score: number;
+    name: string;
 }
 
-export function Win:boolean(){
 
+export interface GameState {
+    P1: GameMasterData;
+    P2: PlayerData;
+    isGameOver: boolean;
+    isWin: boolean;
 
-    return false;
 }
 
 
 
-const Score=()=>{
-   
+//játékmester logikája
+export const GameMAsterSetWord = () => {
+
 }
+
+
+//játékos logikája
+
+
+
+//játék állapota
+
+
 
